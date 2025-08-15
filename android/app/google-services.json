@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "72123174464",
+    "project_id": "skyreon-8186b",
+    "storage_bucket": "skyreon-8186b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72123174464:android:2dedb27eed8a6347d759a5",
+        "android_client_info": {
+          "package_name": "com.example.skyreon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLp9Y2owwdW6pC1inTf50ivXBgHCEzdYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
